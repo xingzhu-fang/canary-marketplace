@@ -1,0 +1,14 @@
+{
+  "name": "canary-mkt",
+  "owner": {
+    "name": "canary"
+  },
+  "plugins": [
+    {
+      "name": "canary-plugin",
+      "description": "canary plugin fixture",
+      "version": "1.0.0",
+      "source": "./plugins/canary-plugin"
+    }
+  ]
+}
