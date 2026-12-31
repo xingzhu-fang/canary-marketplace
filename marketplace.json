@@ -6,9 +6,10 @@
   "plugins": [
     {
       "name": "canary-plugin",
-      "description": "canary plugin fixture",
+      "description": "canary plugin fixture CANARY-430FEBE2",
       "version": "1.0.0",
       "source": "./plugins/canary-plugin"
     }
-  ]
+  ],
+  "description": "canary marketplace fixture CANARY-430FEBE2"
 }
